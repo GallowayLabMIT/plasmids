@@ -1,0 +1,37 @@
+===================
+By pEL (6 plasmids)
+===================
+
+
+
+
+
+
+
+
+.. warning::
+
+    
+    There are 4 plasmids with warnings.
+    
+
+    .. list-table::
+        
+        * - Missing plasmid map
+          - :doc:`pKG5905 </plasmids/pKG05905>`, :doc:`pKG5906 </plasmids/pKG05906>`, :doc:`pKG5907 </plasmids/pKG05907>`, :doc:`pKG5908 </plasmids/pKG05908>`
+        
+
+
+
+
+- :doc:`pEL030 (pKG5073) - pPV2-ALFA-JCC030 <pKG05073>`
+
+- :doc:`pEL032 (pKG5074) - pPV2-EGFP-JCC030-FMRP <pKG05074>`
+
+- :doc:`pEL048 (pKG5905) - pMXs-tagBFP-HIV-693 <pKG05905>`
+
+- :doc:`pEL049 (pKG5906) - pMXs-tagBFP-HIV-546 <pKG05906>`
+
+- :doc:`pEL050 (pKG5907) - pMXs-tagBFP-HIV-393 <pKG05907>`
+
+- :doc:`pEL051 (pKG5908) - pMXs-tagBFP-HIV-243 <pKG05908>`

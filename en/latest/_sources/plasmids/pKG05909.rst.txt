@@ -1,0 +1,41 @@
+=========================================================================================================
+|fa_warning| (W) pKG5909 - pPB-USI.UbC-mCherry-JCC030-Pu.1-WPRE-bGH.DSF-UbC-StayGold-2A-NanoLuc-ALFA-WPRE
+=========================================================================================================
+
+
+**pCF298**
+
+
+
+
+
+.. error::
+
+    
+    - Plasmid is missing a plasmid-map attachment! If this is intended, add `no_map` to Technical Details
+    
+
+
+
+- **Species**: NEB Stable
+- **Stock date**: 2026-12-04
+
+Resistances
+~~~~~~~~~~~
+
+- Ampicillin
+
+
+Plasmid type
+~~~~~~~~~~~~
+
+- Insertion::PiggyBac
+
+
+
+
+
+.. |fa_error| image:: /_static/files/fa_error.svg
+    :width: 20px
+.. |fa_warning| image:: /_static/files/fa_warning.svg
+    :width: 20px
