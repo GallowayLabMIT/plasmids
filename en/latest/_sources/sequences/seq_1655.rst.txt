@@ -1,0 +1,26 @@
+.. _crossref_sequence_1655:
+
+=======================
+lac operator (fragment)
+=======================
+
+lac operator (fragment) appears in
+5 plasmids
+under 2 names.
+
+
+- **lac operator (fragment)**
+
+    - :doc:`pKG3848: pTET216DIVLenti-YB380-mCh-HR </plasmids/pKG03848>`
+
+    - :doc:`pKG3846: pTET207DIVLenti </plasmids/pKG03846>`
+
+    - :doc:`pKG3843: pTET218DIVLenti-YB610-mCh-HR </plasmids/pKG03843>`
+
+    - :doc:`pKG5914: pWM_12x601 </plasmids/pKG05914>`
+
+
+- **LacO**
+
+    - :doc:`pKG5914: pWM_12x601 </plasmids/pKG05914>`
+

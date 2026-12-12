@@ -1,0 +1,17 @@
+.. _crossref_sequence_3762:
+
+====
+RVD1
+====
+
+RVD1 appears in
+2 plasmids
+under 1 name.
+
+
+- **RVD1**
+
+    - :doc:`pKG5892: pLX.Div.[TRE3G-mRu-SV40].[EFS-mGL] </plasmids/pKG05892>`
+
+    - :doc:`pKG5897: pIVT-CLYBL-TALEN-L1 </plasmids/pKG05897>`
+
