@@ -1,0 +1,17 @@
+.. _crossref_sequence_3768:
+
+=============
+AmpR promoter
+=============
+
+AmpR promoter appears in
+2 plasmids
+under 1 name.
+
+
+- **AmpR promoter**
+
+    - :doc:`pKG5914: pPB-USI.TRE3G-hNgn2x3HA-bGH.DSF-CAG-rtTA-2A-mScarlet-ALFA-bGH </plasmids/pKG05914>`
+
+    - :doc:`pKG5914: pWM_12x601 </plasmids/pKG05914_dup1>`
+

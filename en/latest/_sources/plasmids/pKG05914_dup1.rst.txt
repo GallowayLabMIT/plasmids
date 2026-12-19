@@ -1,0 +1,100 @@
+====================
+pKG5914 - pWM_12x601
+====================
+
+
+**12_601**
+
+
+
+
+
+
+- **Species**: NEB stable
+- **Stock date**: 2026-12-11
+
+Resistances
+~~~~~~~~~~~
+
+- Ampicillin
+
+
+Plasmid type
+~~~~~~~~~~~~
+
+- N/A
+
+
+
+Features
+~~~~~~~~
+
+- :ref:`EcoRI <crossref_sequence_3766>`
+
+- :ref:`Widom 601 <crossref_sequence_3767>`
+
+- :ref:`Widom 601 <crossref_sequence_3767>`
+
+- :ref:`Widom 601 <crossref_sequence_3767>`
+
+- :ref:`Widom 601 <crossref_sequence_3767>`
+
+- :ref:`tet operator <crossref_sequence_283>`
+
+- :ref:`tet operator <crossref_sequence_33>`
+
+- :ref:`Widom 601 <crossref_sequence_3767>`
+
+- :ref:`Widom 601 <crossref_sequence_3767>`
+
+- :ref:`Widom 601 <crossref_sequence_3767>`
+
+- :ref:`Widom 601 <crossref_sequence_3767>`
+
+- :ref:`Widom 601 <crossref_sequence_3767>`
+
+- :ref:`Widom 601 <crossref_sequence_3767>`
+
+- :ref:`AmpR promoter <crossref_sequence_3768>`
+
+- :ref:`AmpR <crossref_sequence_1027>`
+
+- :ref:`Kozak <crossref_sequence_17>`
+
+- :ref:`Kozak <crossref_sequence_17>`
+
+- :ref:`CAP binding site <crossref_sequence_183>`
+
+- :ref:`CAP binding site <crossref_sequence_183>`
+
+- :ref:`CAP binding site <crossref_sequence_714>`
+
+- :ref:`lac promoter <crossref_sequence_1034>`
+
+- :ref:`lac promoter <crossref_sequence_3769>`
+
+- :ref:`lac promoter <crossref_sequence_1030>`
+
+- :ref:`lac operator (fragment) <crossref_sequence_1655>`
+
+- :ref:`LacO <crossref_sequence_1655>`
+
+- :ref:`lac operator <crossref_sequence_182>`
+
+- :ref:`lac operator <crossref_sequence_713>`
+
+- :ref:`lac promoter <crossref_sequence_1034>`
+
+- :ref:`T7 promoter <crossref_sequence_282>`
+
+- :ref:`Widom 601 <crossref_sequence_3767>`
+
+- :ref:`Widom 601 <crossref_sequence_3767>`
+
+
+
+
+.. |fa_error| image:: /_static/files/fa_error.svg
+    :width: 20px
+.. |fa_warning| image:: /_static/files/fa_warning.svg
+    :width: 20px
