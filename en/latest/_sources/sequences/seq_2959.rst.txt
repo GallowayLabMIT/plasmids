@@ -1,0 +1,26 @@
+.. _crossref_sequence_2959:
+
+===
+243
+===
+
+243 appears in
+5 plasmids
+under 2 names.
+
+
+- **243**
+
+    - :doc:`pKG5908: pMXs-tagBFP-HIV-243 </plasmids/pKG05908>`
+
+    - :doc:`pKG5907: pMXs-tagBFP-HIV-393 </plasmids/pKG05907>`
+
+    - :doc:`pKG5906: pMXs-tagBFP-HIV-546 </plasmids/pKG05906>`
+
+    - :doc:`pKG5905: pMXs-tagBFP-HIV-693 </plasmids/pKG05905>`
+
+
+- **pENTR-Gibson-FWD**
+
+    - :doc:`pKG1196: pTET008c-ZF-27bp-promoter-EGFP-pA </plasmids/pKG01196>`
+

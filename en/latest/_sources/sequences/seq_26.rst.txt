@@ -1,0 +1,21 @@
+.. _crossref_sequence_26:
+
+=====
+hIL-2
+=====
+
+hIL-2 appears in
+4 plasmids
+under 1 name.
+
+
+- **hIL-2**
+
+    - :doc:`pKG5760: pENTR-CAG.d-hIL2-P2A-EGFP-bGH </plasmids/pKG05760>`
+
+    - :doc:`pKG5922: pPB-EF1a-hIL2-P2A-EGFP-WPRE-bGH </plasmids/pKG05922>`
+
+    - :doc:`pKG5921: pPB-CAG.d-hIL2-P2A-EGFP-WPRE-bGH </plasmids/pKG05921>`
+
+    - :doc:`pKG5920: pPB-SFFV-hIL2-P2A-EGFP-WPRE-bGH </plasmids/pKG05920>`
+
