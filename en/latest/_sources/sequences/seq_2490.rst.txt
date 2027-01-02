@@ -1,0 +1,17 @@
+.. _crossref_sequence_2490:
+
+====
+BCL2
+====
+
+BCL2 appears in
+2 plasmids
+under 1 name.
+
+
+- **BCL2**
+
+    - :doc:`pKG2071: ABC-(Akt-P2A-BCL2-T2A-c-Myc)-b-globin-IVT </plasmids/pKG02071>`
+
+    - :doc:`pKG5779: pMC113_pMXs-myrAKT-p2a-MCL2-p2a-snap-nls </plasmids/pKG05779>`
+

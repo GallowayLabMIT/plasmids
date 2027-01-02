@@ -1,0 +1,30 @@
+===================
+By pEL (9 plasmids)
+===================
+
+
+
+
+
+
+
+
+
+
+- :doc:`pEL030 (pKG5073) - pPV2-ALFA-JCC030 <pKG05073>`
+
+- :doc:`pEL032 (pKG5074) - pPV2-EGFP-JCC030-FMRP <pKG05074>`
+
+- :doc:`pEL048 (pKG5905) - pMXs-tagBFP-HIV-693 <pKG05905>`
+
+- :doc:`pEL049 (pKG5906) - pMXs-tagBFP-HIV-546 <pKG05906>`
+
+- :doc:`pEL050 (pKG5907) - pMXs-tagBFP-HIV-393 <pKG05907>`
+
+- :doc:`pEL051 (pKG5908) - pMXs-tagBFP-HIV-243 <pKG05908>`
+
+- :doc:`pEL052 (pKG5923) - pMXs-TagBFP-2A-p24-160 <pKG05923>`
+
+- :doc:`pEL053 (pKG5924) - pMXs-TagBFP-2A-p24-106 <pKG05924>`
+
+- :doc:`pEL054 (pKG5925) - pMXs-TagBFP-2A-p24-58 <pKG05925>`

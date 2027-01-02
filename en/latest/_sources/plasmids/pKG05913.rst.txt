@@ -1,0 +1,74 @@
+=====================
+pKG5913 - pGEM-3z-601
+=====================
+
+
+**601**
+
+
+
+
+
+
+- **Species**: NEB stable
+- **Stock date**: 2026-12-11
+
+Resistances
+~~~~~~~~~~~
+
+- Ampicillin
+
+
+Plasmid type
+~~~~~~~~~~~~
+
+- N/A
+
+
+
+Features
+~~~~~~~~
+
+- :ref:`AmpR <crossref_sequence_1040>`
+
+- :ref:`AmpR <crossref_sequence_1027>`
+
+- :ref:`AmpR promoter <crossref_sequence_186>`
+
+- :ref:`T7 promoter <crossref_sequence_282>`
+
+- :ref:`40N40 primer1 <crossref_sequence_3770>`
+
+- :ref:`0N0 primer1 <crossref_sequence_3771>`
+
+- :ref:`0N80 primer1 <crossref_sequence_3771>`
+
+- :ref:`Widom601 <crossref_sequence_3767>`
+
+- :ref:`0N0 primer2 <crossref_sequence_3772>`
+
+- :ref:`40N40 primer2 <crossref_sequence_3773>`
+
+- :ref:`0N80 primer2 <crossref_sequence_3774>`
+
+- :ref:`SP6 promoter <crossref_sequence_731>`
+
+- :ref:`lac operator <crossref_sequence_713>`
+
+- :ref:`lac promoter <crossref_sequence_1030>`
+
+- :ref:`lac promoter <crossref_sequence_1028>`
+
+- :ref:`lac promoter <crossref_sequence_1034>`
+
+- :ref:`CAP binding site <crossref_sequence_714>`
+
+- :ref:`ori <crossref_sequence_3775>`
+
+
+
+
+.. |fa_error| image:: /_static/files/fa_error.svg
+    :width: 20px
+.. |fa_warning| image:: /_static/files/fa_warning.svg
+    :width: 20px

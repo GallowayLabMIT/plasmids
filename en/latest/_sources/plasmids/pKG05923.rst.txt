@@ -1,0 +1,70 @@
+================================
+pKG5923 - pMXs-TagBFP-2A-p24-160
+================================
+
+
+**pEL052**
+
+
+
+
+
+
+- **Species**: NEB Stable
+- **Stock date**: 2026-12-16
+
+Resistances
+~~~~~~~~~~~
+
+- Ampicillin
+
+
+Plasmid type
+~~~~~~~~~~~~
+
+- Viral::Retro
+
+
+
+Features
+~~~~~~~~
+
+- :ref:`attR2 <crossref_sequence_678>`
+
+- :ref:`LTR <crossref_sequence_381>`
+
+- :ref:`ori <crossref_sequence_4>`
+
+- :ref:`P2A <crossref_sequence_16>`
+
+- :ref:`TagBFP <crossref_sequence_433>`
+
+- :ref:`WPRE <crossref_sequence_41>`
+
+- :ref:`AmpR promoter <crossref_sequence_186>`
+
+- :ref:`LTR <crossref_sequence_383>`
+
+- :ref:`MMLV Psi <crossref_sequence_378>`
+
+- :ref:`gag (truncated) <crossref_sequence_380>`
+
+- :ref:`pol region <crossref_sequence_379>`
+
+- :ref:`AmpR <crossref_sequence_185>`
+
+- :ref:`START <crossref_sequence_653>`
+
+- :ref:`HIV-1 gag <crossref_sequence_3783>`
+
+- :ref:`p24 capsid protein (CA) <crossref_sequence_3783>`
+
+- :ref:`543 <crossref_sequence_3779>`
+
+
+
+
+.. |fa_error| image:: /_static/files/fa_error.svg
+    :width: 20px
+.. |fa_warning| image:: /_static/files/fa_warning.svg
+    :width: 20px

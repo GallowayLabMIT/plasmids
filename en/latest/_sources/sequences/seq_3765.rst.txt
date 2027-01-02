@@ -1,0 +1,21 @@
+.. _crossref_sequence_3765:
+
+========
+mScarlet
+========
+
+mScarlet appears in
+4 plasmids
+under 1 name.
+
+
+- **mScarlet**
+
+    - :doc:`pKG5911: pSHIP.DSF-CAG-rtTA-2A-mScarlet-ALFA-bGH </plasmids/pKG05911>`
+
+    - :doc:`pKG5915: pPB-USI.TRE3G-hPu.1-WPRE-bGH.DSF-CAG-rtTA-2A-mScarlet-ALFA-bGH </plasmids/pKG05915>`
+
+    - :doc:`pKG5916: pPB-USI.TRE3G-hNgn2x3HA-WPRE.DSF-CAG-rtTA-2A-mScarlet-ALFA-bGH </plasmids/pKG05916>`
+
+    - :doc:`pKG5914: pPB-USI.TRE3G-hNgn2x3HA-bGH.DSF-CAG-rtTA-2A-mScarlet-ALFA-bGH </plasmids/pKG05914>`
+

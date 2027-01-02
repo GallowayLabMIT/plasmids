@@ -1,0 +1,31 @@
+.. _crossref_sequence_2588:
+
+===
+393
+===
+
+393 appears in
+6 plasmids
+under 3 names.
+
+
+- **393**
+
+    - :doc:`pKG5907: pMXs-tagBFP-HIV-393 </plasmids/pKG05907>`
+
+    - :doc:`pKG5906: pMXs-tagBFP-HIV-546 </plasmids/pKG05906>`
+
+    - :doc:`pKG5905: pMXs-tagBFP-HIV-693 </plasmids/pKG05905>`
+
+
+- **Modified base pairs**
+
+    - :doc:`pKG1875: RADAR-CC035 lenti3-CMVTO-BFP-ar70587 </plasmids/pKG01875>`
+
+
+- **New Feature(13)**
+
+    - :doc:`pKG922: pFLIP31_pENTR-VCre-GIBC </plasmids/pKG00922>`
+
+    - :doc:`pKG603: PV1-GAI-L1-VCre-173C-NLS-BGHpA (GIB inducible VCre C) </plasmids/pKG00603>`
+

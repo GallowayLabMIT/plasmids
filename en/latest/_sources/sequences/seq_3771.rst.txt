@@ -1,0 +1,20 @@
+.. _crossref_sequence_3771:
+
+===========
+0N0 primer1
+===========
+
+0N0 primer1 appears in
+2 plasmids
+under 2 names.
+
+
+- **0N0 primer1**
+
+    - :doc:`pKG5913: pGEM-3z-601 </plasmids/pKG05913>`
+
+
+- **0N80 primer1**
+
+    - :doc:`pKG5913: pGEM-3z-601 </plasmids/pKG05913>`
+

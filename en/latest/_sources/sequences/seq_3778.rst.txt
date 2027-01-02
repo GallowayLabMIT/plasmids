@@ -1,0 +1,20 @@
+.. _crossref_sequence_3778:
+
+==========
+H24 -1 aag
+==========
+
+H24 -1 aag appears in
+2 plasmids
+under 2 names.
+
+
+- **HIV-1 gag**
+
+    - :doc:`pKG5906: pMXs-tagBFP-HIV-546 </plasmids/pKG05906>`
+
+
+- **p24 capsid protein (CA)**
+
+    - :doc:`pKG5906: pMXs-tagBFP-HIV-546 </plasmids/pKG05906>`
+
